@@ -16,7 +16,13 @@ prefix="c" uri="jakarta.tags.core" %>
   <body class="bg-light">
     <nav class="navbar navbar-expand-md navbar-dark bg-dark mb-4">
       <div class="container">
-        <a class="navbar-brand" href="${ctx}/catalogue">Vidéothèque</a>
+        <a class="navbar-brand" href="${ctx}/catalogue">
+          <img
+            src="${ctx}/images/affiches/logo.png"
+            alt="Vidéothèque"
+            class="logo-nav"
+          />
+        </a>
         <button
           class="navbar-toggler"
           type="button"
